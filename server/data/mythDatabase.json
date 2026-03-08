@@ -1,0 +1,302 @@
+[
+    {
+        "claim": "drinking lemon cures cancer",
+        "classification": "Myth",
+        "explanation": "There is no scientific evidence that lemon cures cancer. While lemon contains vitamin C and antioxidants which support general health, it cannot treat or cure cancer. Cancer requires proper medical treatment.",
+        "category": "cancer"
+    },
+    {
+        "claim": "lemon water cures cancer",
+        "classification": "Myth",
+        "explanation": "Lemon water does not cure cancer. This is a widely debunked myth. While staying hydrated is beneficial, there is no evidence that lemon water has anti-cancer properties sufficient to treat the disease.",
+        "category": "cancer"
+    },
+    {
+        "claim": "vaccines cause autism",
+        "classification": "Myth",
+        "explanation": "Extensive scientific research involving millions of children has consistently found no link between vaccines and autism. The original 1998 study claiming this link was fraudulent and has been retracted.",
+        "category": "vaccines"
+    },
+    {
+        "claim": "we only use 10% of our brain",
+        "classification": "Myth",
+        "explanation": "Brain imaging studies show that we use virtually every part of the brain, and most of the brain is active most of the time. Different areas are responsible for different functions and they work together.",
+        "category": "brain"
+    },
+    {
+        "claim": "cracking knuckles causes arthritis",
+        "classification": "Myth",
+        "explanation": "Multiple studies have found no connection between knuckle cracking and arthritis. The sound comes from gas bubbles bursting in the synovial fluid. However, excessive cracking may lead to reduced grip strength.",
+        "category": "bones"
+    },
+    {
+        "claim": "reading in dim light damages your eyes",
+        "classification": "Myth",
+        "explanation": "Reading in dim light can cause eye strain and temporary discomfort but does not cause permanent damage to your eyesight. Your eyes may feel tired but will recover with rest.",
+        "category": "eyes"
+    },
+    {
+        "claim": "eating carrots improves night vision",
+        "classification": "Partially True",
+        "explanation": "Carrots contain beta-carotene which the body converts to vitamin A, essential for eye health. However, eating extra carrots won't give you superhuman night vision – it only helps if you have a vitamin A deficiency.",
+        "category": "eyes"
+    },
+    {
+        "claim": "you need 8 glasses of water a day",
+        "classification": "Partially True",
+        "explanation": "While adequate hydration is important, the exact amount varies by person, climate, and activity level. The '8 glasses' rule is a general guideline – you also get water from foods. Listen to your body's thirst signals.",
+        "category": "hydration"
+    },
+    {
+        "claim": "cold weather causes colds",
+        "classification": "Myth",
+        "explanation": "Colds are caused by viruses, not cold temperatures. However, cold weather may indirectly increase infection risk as people spend more time indoors in close contact, facilitating virus spread.",
+        "category": "immunity"
+    },
+    {
+        "claim": "sugar makes children hyperactive",
+        "classification": "Myth",
+        "explanation": "Multiple double-blind studies have found no link between sugar consumption and hyperactivity in children. The perception may be due to the exciting contexts in which sugary foods are consumed (parties, holidays).",
+        "category": "nutrition"
+    },
+    {
+        "claim": "you should wait 30 minutes after eating before swimming",
+        "classification": "Myth",
+        "explanation": "There is no medical evidence that swimming after eating causes dangerous cramps. While eating a large meal may cause minor discomfort, it is not dangerous to swim after eating.",
+        "category": "exercise"
+    },
+    {
+        "claim": "starving a fever feed a cold",
+        "classification": "Myth",
+        "explanation": "Your body needs nutrition and hydration when fighting any illness. Starving yourself during a fever deprives your immune system of the energy it needs. Stay hydrated and eat when you can.",
+        "category": "illness"
+    },
+    {
+        "claim": "eating at night makes you fat",
+        "classification": "Partially True",
+        "explanation": "Weight gain depends on total calorie intake vs expenditure, not timing. However, late-night eating often involves less healthy choices and larger portions, which can contribute to weight gain.",
+        "category": "nutrition"
+    },
+    {
+        "claim": "antibiotics cure viral infections",
+        "classification": "Myth",
+        "explanation": "Antibiotics only work against bacterial infections, not viral ones like the common cold or flu. Misuse of antibiotics contributes to antibiotic resistance, a major public health threat.",
+        "category": "medicine"
+    },
+    {
+        "claim": "organic food is more nutritious",
+        "classification": "Partially True",
+        "explanation": "Some studies show slightly higher antioxidant levels in organic produce, but the nutritional difference is generally minimal. Organic farming does reduce pesticide exposure, which is a separate health consideration.",
+        "category": "nutrition"
+    },
+    {
+        "claim": "detox diets remove toxins",
+        "classification": "Myth",
+        "explanation": "Your liver and kidneys naturally detoxify your body. There is no scientific evidence that detox diets, juices, or supplements remove toxins any better than your body's own systems.",
+        "category": "nutrition"
+    },
+    {
+        "claim": "shaving makes hair grow back thicker",
+        "classification": "Myth",
+        "explanation": "Shaving cuts hair at the surface, creating a blunt tip that may feel coarser. It does not change hair thickness, color, or rate of growth. This is a well-studied dermatological fact.",
+        "category": "skin"
+    },
+    {
+        "claim": "you lose most body heat through your head",
+        "classification": "Myth",
+        "explanation": "You lose heat from any exposed body part proportionally to its surface area. The head accounts for about 10% of body surface area. The myth likely originated from old military studies with flawed methodology.",
+        "category": "body"
+    },
+    {
+        "claim": "vitamin C prevents colds",
+        "classification": "Partially True",
+        "explanation": "Regular vitamin C supplementation may slightly reduce cold duration (by about 8% in adults) but does not prevent colds. Taking vitamin C after cold symptoms start has minimal benefit.",
+        "category": "immunity"
+    },
+    {
+        "claim": "microwaves cause cancer",
+        "classification": "Myth",
+        "explanation": "Microwaves use non-ionizing radiation that cannot damage DNA or cause cancer. They simply cause water molecules in food to vibrate, producing heat. They are extensively tested for safety.",
+        "category": "cancer"
+    },
+    {
+        "claim": "breakfast is the most important meal",
+        "classification": "Partially True",
+        "explanation": "While eating breakfast can provide energy and improve concentration, studies show mixed results. Intermittent fasting research suggests skipping breakfast isn't necessarily harmful. Individual needs vary.",
+        "category": "nutrition"
+    },
+    {
+        "claim": "phones cause brain cancer",
+        "classification": "Myth",
+        "explanation": "Large-scale studies have not found a definitive link between cell phone use and brain cancer. Phones emit non-ionizing radiation at very low levels, which current evidence suggests is not harmful.",
+        "category": "cancer"
+    },
+    {
+        "claim": "milk strengthens bones",
+        "classification": "Partially True",
+        "explanation": "Milk contains calcium and vitamin D which support bone health. However, some studies show countries with high dairy consumption don't necessarily have lower fracture rates. Other factors like exercise matter too.",
+        "category": "bones"
+    },
+    {
+        "claim": "sitting too close to TV damages eyes",
+        "classification": "Myth",
+        "explanation": "Modern TVs do not emit harmful radiation. Sitting close may cause temporary eye strain but won't cause permanent damage. Children often sit close because they can focus at shorter distances.",
+        "category": "eyes"
+    },
+    {
+        "claim": "honey cures allergies",
+        "classification": "Partially True",
+        "explanation": "Local honey MAY help with pollen allergies through gradual exposure, but scientific evidence is limited and inconsistent. It is not a reliable treatment for allergies and should not replace medical treatment.",
+        "category": "immunity"
+    },
+    {
+        "claim": "you should drink 8 glasses of water daily",
+        "classification": "Partially True",
+        "explanation": "Hydration needs vary by person, activity, and climate. While 8 glasses is a reasonable baseline, many people get adequate water from food and other beverages. Monitor urine color as a guide.",
+        "category": "hydration"
+    },
+    {
+        "claim": "eating fat makes you fat",
+        "classification": "Myth",
+        "explanation": "Dietary fat does not directly cause body fat gain. Weight gain comes from consuming more calories than you burn, regardless of the source. Healthy fats are essential for brain function and hormone production.",
+        "category": "nutrition"
+    },
+    {
+        "claim": "natural remedies are always safe",
+        "classification": "Myth",
+        "explanation": "Natural does not mean safe. Many natural substances can be toxic, interact with medications, or cause allergic reactions. Arsenic, hemlock, and belladonna are all natural but highly dangerous.",
+        "category": "medicine"
+    },
+    {
+        "claim": "blood is blue inside the body",
+        "classification": "Myth",
+        "explanation": "Blood is always red. Deoxygenated blood is dark red, not blue. Veins appear blue through the skin due to how light penetrates and is absorbed by skin tissue, not because of blood color.",
+        "category": "body"
+    },
+    {
+        "claim": "stress causes gray hair",
+        "classification": "Partially True",
+        "explanation": "Recent research from Harvard (2020) found that stress can indeed accelerate graying by affecting stem cells in hair follicles. However, genetics remains the primary factor in when you go gray.",
+        "category": "stress"
+    },
+    {
+        "claim": "drinking water helps lose weight",
+        "classification": "Partially True",
+        "explanation": "Water itself doesn't burn fat, but drinking water before meals can reduce appetite and calorie intake. Staying hydrated supports metabolism. Replacing sugary drinks with water reduces calorie consumption.",
+        "category": "nutrition"
+    },
+    {
+        "claim": "turmeric cures all diseases",
+        "classification": "Myth",
+        "explanation": "While turmeric contains curcumin with anti-inflammatory properties, it is not a cure-all. It may help with inflammation and has shown promise in some studies, but it cannot replace medical treatment for diseases.",
+        "category": "medicine"
+    },
+    {
+        "claim": "ginger cures nausea",
+        "classification": "Partially True",
+        "explanation": "Ginger has been shown in multiple studies to help reduce nausea, particularly pregnancy-related and post-surgery nausea. However, it may not work for all types of nausea and shouldn't replace medical treatment for severe cases.",
+        "category": "medicine"
+    },
+    {
+        "claim": "sleeping less than 6 hours is fine",
+        "classification": "Myth",
+        "explanation": "Chronic sleep deprivation (less than 7 hours for adults) is linked to increased risk of heart disease, diabetes, obesity, depression, and weakened immunity. Very few people genuinely function well on less than 6 hours.",
+        "category": "sleep"
+    },
+    {
+        "claim": "gluten free diet is healthier for everyone",
+        "classification": "Myth",
+        "explanation": "Gluten-free diets are essential for people with celiac disease or gluten sensitivity. For others, there is no proven health benefit, and gluten-free products may lack important nutrients found in whole grains.",
+        "category": "nutrition"
+    },
+    {
+        "claim": "stretching before exercise prevents injury",
+        "classification": "Partially True",
+        "explanation": "Dynamic stretching (active movements) before exercise can help. However, static stretching before exercise may actually reduce performance. A proper warm-up with light activity is more important for injury prevention.",
+        "category": "exercise"
+    },
+    {
+        "claim": "coconut oil is a superfood",
+        "classification": "Partially True",
+        "explanation": "Coconut oil has antimicrobial properties and medium-chain fats, but it's also high in saturated fat. The American Heart Association advises limiting saturated fat. It's not harmful in moderation but isn't a miracle food.",
+        "category": "nutrition"
+    },
+    {
+        "claim": "mental illness is a sign of weakness",
+        "classification": "Myth",
+        "explanation": "Mental illness is a medical condition caused by complex interactions of genetic, biological, environmental, and psychological factors. It has nothing to do with personal weakness or character flaws.",
+        "category": "mental_health"
+    },
+    {
+        "claim": "eating eggs raises cholesterol dangerously",
+        "classification": "Myth",
+        "explanation": "For most people, dietary cholesterol from eggs has a relatively small impact on blood cholesterol. Recent research shows eggs can be part of a healthy diet. The 2020 Dietary Guidelines removed the cholesterol intake limit.",
+        "category": "nutrition"
+    },
+    {
+        "claim": "wifi causes cancer",
+        "classification": "Myth",
+        "explanation": "WiFi uses non-ionizing radio waves at very low power levels. Multiple large-scale studies have found no evidence that WiFi radiation causes cancer or other health problems.",
+        "category": "cancer"
+    },
+    {
+        "claim": "green tea cures cancer",
+        "classification": "Myth",
+        "explanation": "While green tea contains antioxidants (catechins) that have shown anti-cancer properties in lab studies, drinking green tea does not cure cancer. It may have modest protective effects as part of a healthy diet.",
+        "category": "cancer"
+    },
+    {
+        "claim": "chocolate is bad for health",
+        "classification": "Partially True",
+        "explanation": "Dark chocolate (70%+ cocoa) contains antioxidants and may benefit heart health in moderation. However, most commercial chocolate is high in sugar and fat. The key is moderation and choosing dark chocolate.",
+        "category": "nutrition"
+    },
+    {
+        "claim": "you can catch cold from being cold",
+        "classification": "Myth",
+        "explanation": "Colds are caused by viruses, not temperature. Being cold doesn't make you sick, though cold air may dry nasal passages making you slightly more susceptible to viruses you're already exposed to.",
+        "category": "immunity"
+    },
+    {
+        "claim": "eating before bed causes nightmares",
+        "classification": "Partially True",
+        "explanation": "Eating heavy meals before bed can cause indigestion and disrupt sleep, potentially leading to more vivid or disturbing dreams. However, light snacks before bed generally don't cause nightmares.",
+        "category": "sleep"
+    },
+    {
+        "claim": "apple cider vinegar cures everything",
+        "classification": "Myth",
+        "explanation": "While apple cider vinegar may have modest benefits for blood sugar management, it is not a cure-all. Claims about it curing cancer, obesity, or heart disease are not supported by scientific evidence.",
+        "category": "medicine"
+    },
+    {
+        "claim": "msg is dangerous",
+        "classification": "Myth",
+        "explanation": "Extensive research by FDA, WHO, and numerous studies have found MSG (monosodium glutamate) to be safe for consumption. 'Chinese Restaurant Syndrome' has not been reproduced in controlled studies.",
+        "category": "nutrition"
+    },
+    {
+        "claim": "alkaline water is healthier",
+        "classification": "Myth",
+        "explanation": "Your body maintains blood pH precisely regardless of what you eat or drink. There is no strong scientific evidence that alkaline water provides health benefits beyond normal hydration.",
+        "category": "hydration"
+    },
+    {
+        "claim": "diabetes is caused by eating too much sugar",
+        "classification": "Partially True",
+        "explanation": "Type 1 diabetes is an autoimmune condition unrelated to sugar intake. Type 2 diabetes involves insulin resistance influenced by genetics, obesity, and lifestyle – not just sugar. However, excessive sugar contributes to obesity, a risk factor.",
+        "category": "medicine"
+    },
+    {
+        "claim": "hair and nails continue to grow after death",
+        "classification": "Myth",
+        "explanation": "Hair and nails do not grow after death. The skin dehydrates and retracts, making hair and nails appear longer. All cell division stops after death when oxygen supply ceases.",
+        "category": "body"
+    },
+    {
+        "claim": "exercising is bad for joints",
+        "classification": "Myth",
+        "explanation": "Regular moderate exercise actually strengthens joints by building supporting muscles and maintaining cartilage health. Lack of exercise leads to joint stiffness and weakness. However, extreme overexertion can cause injury.",
+        "category": "exercise"
+    }
+]
